@@ -1,0 +1,84 @@
+:root {
+	--color-page-bg: cadetblue;
+	--color-surface: #fff;
+	--color-primary: cornflowerblue;
+	--color-image-placeholder: #eee;
+	--color-text: #333;
+	--color-text-inverse: #fff;
+
+	--space-xs: 0.25rem;
+	--space-sm: 0.5rem;
+	--space-md: 1rem;
+
+	--radius-sm: 0.25rem;
+	--radius-md: 0.5rem;
+
+	--font-base: Verdana, Geneva, Tahoma, sans-serif;
+	--text-sm: 0.75rem;
+	--text-md: 1rem;
+	--font-weight-semibold: 600;
+}
+
+* {
+	box-sizing: border-box;
+}
+
+body {
+	background-color: var(--color-page-bg);
+	font-family: var(--font-base);
+	font-size: var(--text-md);
+	margin: 0;
+	color: var(--color-text);
+}
+
+.card {
+	--card-width: 16rem;
+	--card-padding: var(--space-md);
+	--card-radius: var(--radius-md);
+	--card-image-height: 12rem;
+	--card-footer-margin-top: var(--space-sm);
+	--card-button-size: 1.75rem;
+
+	margin: 0 auto;
+	padding: var(--card-padding);
+	width: var(--card-width);
+	background-color: var(--color-surface);
+	border-radius: var(--card-radius);
+}
+
+.card__image {
+	width: 100%;
+	height: var(--card-image-height);
+	background-color: var(--color-image-placeholder);
+	border-radius: var(--card-radius);
+}
+
+.card__title {
+	padding-top: var(--space-sm);
+	font-size: var(--text-sm);
+}
+
+.card__button {
+	display: table-cell;
+	width: var(--card-button-size);
+	height: var(--card-button-size);
+	background-color: var(--color-primary);
+	border-radius: var(--radius-sm);
+	vertical-align: middle;
+	color: var(--color-text-inverse);
+	font-weight: var(--font-weight-semibold);
+	text-align: center;
+}
+
+.card__price {
+	display: table-cell;
+	width: 100%;
+	vertical-align: middle;
+	font-weight: var(--font-weight-semibold);
+}
+
+.card__footer {
+	display: table;
+	width: 100%;
+	margin-top: var(--card-footer-margin-top);
+}

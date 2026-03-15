@@ -1,0 +1,86 @@
+* {
+	box-sizing: border-box;
+}
+
+body {
+	margin: 0;
+	font: 16px Verdana, Geneva, Tahoma, sans-serif;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	gap: 1rem;
+	min-height: 100vh;
+}
+
+.card {
+	--card-bg: #fff;
+	--card-fg: #333;
+	--card-border: royalblue;
+	--btn-bg: transparent;
+	--btn-fg: currentColor;
+	--btn-border: currentColor;
+	--btn-hover-bg: blue;
+	--btn-hover-fg: #fff;
+	--btn-hover-border: var(--btn-border);
+
+	width: 300px;
+	padding: 1rem;
+	border: 0.125rem solid var(--card-border);
+	border-radius: 0.5rem;
+	background: var(--card-bg);
+	color: var(--card-fg);
+}
+
+
+
+.card__title {
+	font-size: 1.125rem;
+}
+
+.card__text {
+	font-size: 0.875rem;
+}
+
+.card__button {
+	width: 100%;
+	padding: 4px 0;
+	background: var(--btn-bg);
+	color: var(--btn-fg);
+	border: 2px solid var(--btn-border);
+}
+
+.card__button:hover {
+	background: var(--btn-hover-bg);
+	color: var(--btn-hover-fg);
+	border-color: var(--btn-hover-border);
+}
+
+.card--dark {
+	--card-bg: #333;
+	--card-fg: #fff;
+	--card-border: #333;
+	--btn-bg: transparent;
+	--btn-fg: #fff;
+	--btn-border: #fff;
+	--btn-hover-bg: #818181;
+	--btn-hover-border: #818181;
+}
+
+.card--outline {
+	--card-bg: #fff;
+	--card-fg: #333;
+	--card-border: #333;
+	--btn-bg: #333;
+	--btn-fg: #fff;
+	--btn-border: #333;
+	--btn-hover-bg: #fff;
+	--btn-hover-fg: #333;
+}
+
+.card--primary {
+	--card-border: rgb(82, 164, 82);
+	--btn-bg: rgb(82, 164, 82);
+	--btn-fg: #fff;
+	--btn-border: transparent;
+	--btn-hover-bg: rgb(97, 191, 97);
+}
